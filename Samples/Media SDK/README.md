@@ -2,6 +2,20 @@
 
 The Media SDK extends the Platform SDK with comprehensive video capabilities for Security Center. It provides real-time video streaming, playback control, audio transmission, PTZ camera operations, and video export functionality. This guide explains the core concepts, classes, and architectural patterns you need to understand when working with media in Security Center integrations.
 
+## Key Features
+
+- **Live Video Streaming**: Display real-time camera feeds in WPF applications using the `MediaPlayer` control, with automatic reconnection, privacy protection, and snapshot support
+- **Archived Video Playback**: Play back recorded video with seeking, speed control, and frame-by-frame stepping using the `MediaPlayer` or low-level `PlaybackStreamReader`
+- **Frame-Level Video Processing**: Access decoded video frames programmatically for custom image processing, motion detection, and computer vision workflows via `VideoSourceFilter`
+- **Multi-Camera Synchronization**: Coordinate playback across multiple camera feeds simultaneously with `MediaPlayerSynchronizer`, including synchronized seeking and speed control
+- **PTZ Camera Control**: Pan, tilt, and zoom cameras using `PtzCoordinatesManager` (single camera) or `AggregatePtzCoordinatesManager` (multiple cameras), with preset and tour support
+- **Video Export**: Export video from multiple cameras and time ranges to Security Center's native G64/G64X formats using `MediaExporter`
+- **Video Format Conversion**: Convert G64 video files to MP4 or ASF formats for broader compatibility using `G64ToMp4Converter` and `G64ToAsfConverter`
+- **File Encryption**: Protect sensitive video content with password-based encryption and decryption via `FileCryptingManager`
+- **Audio Capture & Transmission**: Record audio streams from cameras with `AudioRecorder` and transmit audio to cameras and intercoms with `AudioTransmitter`
+- **Dynamic Video Overlays**: Draw real-time text, shapes, and images on top of live video streams using the `Overlay` class
+- **Archive Timeline Discovery**: Query available video sequences in Security Center archives to build timeline interfaces with `PlaybackSequenceQuerier`
+
 ## Prerequisites
 
 - **.NET Framework 4.8.1**: The Media SDK only supports the .NET Framework; it does not support .NET 8 yet.  

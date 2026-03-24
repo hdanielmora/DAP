@@ -2,6 +2,17 @@
 
 The Plugin SDK for Genetec Security Center allows technology partners to create advanced, fully embedded integrations that function as custom roles within the system.
 
+## Key Features
+
+- **Custom Role Creation**: Build fully embedded custom roles that appear and behave like built-in Security Center roles (e.g., Archiver, Access Manager), complete with server assignment and role-type configuration
+- **Server-Side Processing**: Run background services and business logic on the Security Center server, independently of any client application
+- **Automatic Failover Support**: Inherit built-in failover capabilities so your plugin automatically switches to a secondary server if the primary fails, ensuring continuous operation
+- **Health Monitoring Integration**: Benefit from Security Center's built-in health monitoring (status, history, and statistics) for your plugin role without additional implementation
+- **Database Integration**: Manage plugin-specific data using the `IPluginDatabaseSupport` interface and `DatabaseManager`, including schema creation, versioned upgrade scripts, and cleanup operations
+- **Custom Report Generation**: Handle native and custom report queries through the `OnQueryReceived` lifecycle method, enabling data retrieval from your plugin's database
+- **Config Tool & Security Desk Integration**: Optionally include workspace module components alongside your plugin for seamless UI configuration and monitoring within Security Center client applications
+- **Isolated Process Execution**: Each plugin instance runs in its own `GenetecPlugin.exe` process, providing isolation from other plugins and the main server process
+
 ## Understanding Roles in Security Center
 
 Before diving into plugin development, it's important to understand the concept of Roles in Security Center, as plugins function as custom roles within the system.

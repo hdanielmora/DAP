@@ -3,6 +3,18 @@
 
 The Platform SDK provides the foundation for all Security Center integrations, offering core functionality for authentication, entity management, and system interactions. This collection of samples demonstrates the essential patterns and capabilities that serve as building blocks for Media SDK, Workspace SDK, and Plugin SDK development.
 
+## Key Features
+
+- **Authentication & Connection Management**: Establish and maintain connections to Security Center using the `Engine` class with full support for connection state monitoring and error handling
+- **Entity Management**: Create, read, update, and delete Security Center entities (cameras, cardholders, doors, areas, and more) through a client-side entity cache
+- **Event Monitoring**: Subscribe to and process real-time system events, including alarms, access events, and custom event types
+- **Report Queries**: Execute structured queries to retrieve historical data such as audit trails, activity trails, video file archives, and video sequences
+- **Transaction Management**: Perform atomic create, modify, and delete operations on entities using the `TransactionManager`
+- **Custom Fields**: Define and manage custom metadata fields on Security Center entities
+- **Alarm Processing**: Monitor, acknowledge, and manage alarm states in real time
+- **Inter-Application Communication**: Send and receive messages between Security Center applications using the `RequestManager`
+- **Multi-Framework Support**: Build integrations targeting .NET Framework 4.8.1 or .NET 8 (requires Security Center SDK 5.12.2+)
+
 ## Understanding the SDK Components
 
 ### The Engine Class

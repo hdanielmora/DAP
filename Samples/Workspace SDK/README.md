@@ -3,6 +3,18 @@
 The Workspace SDK is a development framework that allows you to extend Security Center's client applications (Security Desk and Config Tool) with custom user interface components. It enables developers to create seamless integrations that feel like native parts of the Security Center experience.
 This guide demonstrates how to build a Workspace module for Security Center. Workspace modules allow you to extend Security Desk and Config Tool with custom UI tasks, panels, widgets, options, and other components.
 
+## Key Features
+
+- **Custom Security Desk Tasks & Pages**: Create fully integrated task panels that appear natively within the Security Desk application, providing custom workflows and dashboards
+- **Config Tool Configuration Pages**: Add custom configuration pages and property panels to Config Tool for managing your integration's settings alongside Security Center entities
+- **Dashboard Widgets & Tile Components**: Build reusable widget and tile components that users can add to their Security Desk dashboards for monitoring and visualization
+- **Options Extensions**: Extend the Security Center options dialogs with custom settings panels for your module
+- **Application-Type Awareness**: Register components selectively for Security Desk, Config Tool, or both, using `Workspace.ApplicationType` checks
+- **Module Lifecycle Management**: Structured `Load()` and `Unload()` lifecycle hooks ensure proper initialization and cleanup of resources
+- **Shared Engine Integration**: Access the same Security Center `Engine` instance (entity cache, credentials, and directory connection) as the host application without separate authentication
+- **Flexible Dependency Resolution**: Support both automatic assembly probing (`AddFoldersToAssemblyProbe`) and custom `AssemblyResolver` strategies for third-party dependencies
+- **Client-Side Only Execution**: Modules run inside Security Desk or Config Tool processes, providing deep UI integration without requiring server-side role deployment
+
 ## Prerequisites
 
 - **.NET Framework 4.8.1**: The Workspace SDK only supports the .NET Framework; it does not support .NET 8 yet.  
